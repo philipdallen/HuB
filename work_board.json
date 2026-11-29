@@ -32,7 +32,7 @@
     "2026-11-29": 0.0
   },
   "claims": {},
-  "generated": "2026-11-29T09:14:12Z",
+  "generated": "2026-11-29T09:38:43Z",
   "needs_you": [
     {
       "labels": [
@@ -502,7 +502,7 @@
       ],
       "blocked_needs_input": 8,
       "claimed": 0,
-      "on_hold": 78
+      "on_hold": 79
     }
   },
   "recent_runs": [
