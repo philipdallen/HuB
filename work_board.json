@@ -1,6 +1,6 @@
 {
   "claims": {},
-  "generated": "2026-12-11T01:54:18Z",
+  "generated": "2026-12-11T17:57:35Z",
   "needs_you": [
     {
       "labels": [
@@ -470,7 +470,7 @@
       ],
       "blocked_needs_input": 8,
       "claimed": 0,
-      "on_hold": 88
+      "on_hold": 89
     }
   },
   "recent_runs": [
@@ -505,22 +505,6 @@
       "repo": "Maith",
       "run_id": "20261112-0203-05d0",
       "start": "2026-11-12T02:03:00Z"
-    },
-    {
-      "issue": 30,
-      "minutes": null,
-      "outcome": null,
-      "repo": "Maith",
-      "run_id": "20261112-0002-e85c",
-      "start": "2026-11-12T00:02:00Z"
-    },
-    {
-      "issue": 30,
-      "minutes": null,
-      "outcome": null,
-      "repo": "Maith",
-      "run_id": "20261111-1030-3097",
-      "start": "2026-11-11T10:30:00Z"
     }
   ],
   "repos": [
@@ -537,8 +521,7 @@
   },
   "runs_by_day": {
     "Maith": {
-      "2026-11-11": 1,
-      "2026-11-12": 3,
+      "2026-11-12": 2,
       "2026-11-13": 0,
       "2026-11-14": 0,
       "2026-11-15": 0,
