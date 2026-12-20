@@ -1,6 +1,6 @@
 {
   "claims": {},
-  "generated": "2026-12-20T11:58:06Z",
+  "generated": "2026-12-20T17:09:45Z",
   "needs_you": [
     {
       "labels": [
@@ -470,7 +470,7 @@
       ],
       "blocked_needs_input": 8,
       "claimed": 0,
-      "on_hold": 97
+      "on_hold": 16
     }
   },
   "recent_runs": [],
