@@ -1,6 +1,6 @@
 # HuB — the work board
 
-> **The board over proactive agent operations — scheduled triggers, task pools, frozen criteria, human gates, append-only records. Built summer 2026.**
+> **Proactive agent operations — scheduled triggers, task pools, frozen criteria, human gates, append-only records — shown on this read-only board. Built summer 2026.**
 
 
 A read-only, static dashboard that answers two questions about a portfolio of
