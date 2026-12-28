@@ -1,5 +1,8 @@
 # HuB — the work board
 
+> **The board over proactive agent operations — scheduled triggers, task pools, frozen criteria, human gates, append-only records. Built summer 2026.**
+
+
 A read-only, static dashboard that answers two questions about a portfolio of
 agent-worked repos: **is the machine running?** and **is work getting done?**
 It fetches each tracked repo's `status_log.jsonl` plus a current-state
