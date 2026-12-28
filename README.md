@@ -2,6 +2,8 @@
 
 > **Proactive agent operations — scheduled triggers, task pools, frozen criteria, human gates, append-only records — shown on this read-only board. Built summer 2026.**
 
+_Context: the public board over Phil Allen's AI-first program — see the [profile evidence index](https://github.com/philipdallen/philipdallen); it observes [Maith](https://github.com/philipdallen/Maith), [PleaNP](https://github.com/philipdallen/PleaNP), [ephapse](https://github.com/philipdallen/ephapse), [rubato](https://github.com/philipdallen/rubato)._
+
 
 A read-only, static dashboard that answers two questions about a portfolio of
 agent-worked repos: **is the machine running?** and **is work getting done?**
